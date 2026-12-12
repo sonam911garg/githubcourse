@@ -1,0 +1,11 @@
+order_id,order_date,customer,product,quantity,price
+1001,2026-11-20,Rahul,Laptop,1,50000
+1002,2026-11-20,Priya,Mouse,2,500
+1003,2026-11-20,Amit,Keyboard,1,1500
+1004,2026-11-21,Neha,Monitor,2,12000
+1005,2026-11-21,Rahul,Mouse,3,500
+1006,2026-11-21,Priya,Laptop,1,50000
+1007,2026-11-22,Amit,Mouse,2,500
+1008,2026-11-22,Neha,Keyboard,1,1500
+1009,2026-11-22,Rahul,Monitor,1,12000
+1010,2026-11-23,Priya,Mouse,4,500
